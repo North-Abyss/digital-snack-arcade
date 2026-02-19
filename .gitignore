@@ -1,0 +1,25 @@
+# Local Setup & Guides (Private)
+INTEGRATION_GUIDE.md
+setup_games.sh
+
+# System & IDE Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build/Node
+node_modules/
+dist/
+build/
+
+# Build artifacts (if any)
+dist/
+build/
+
+# Local backup files
+*_backup/
+*.bak
+

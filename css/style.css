@@ -1,0 +1,116 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Typography */
+h1, h2, h3 {
+    font-family: 'Press Start 2P', cursive; /* Retro Gaming Font */
+    text-transform: uppercase;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Lobby Specifics */
+.lobby-container {
+    width: 100%;
+    max-width: 600px; /* Mobile-first constraint */
+    padding: 20px;
+    background: radial-gradient(circle at top, #1a1a2e, #000);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    margin-bottom: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.glow-text {
+    font-size: 2rem;
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #00f;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+#player-id {
+    color: #ff0;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.8rem;
+}
+
+/* Game List */
+.game-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #0f0;
+    background: rgba(0, 255, 0, 0.1);
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.3);
+}
+
+.card-content h2 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.btn-play {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #e91e63;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    text-shadow: 1px 1px 0 #000;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+    padding-top: 40px;
+    color: #555;
+    font-size: 0.8rem;
+    text-align: center;
+}
